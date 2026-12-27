@@ -31,6 +31,7 @@ The database contains 10 tables.
 
 ```text
 medical-center-database/
+├── LICENSE
 ├── README.md
 ├── docs/
 │   └── er-diagram.png
